@@ -1,0 +1,181 @@
+
+    :root {
+      --primary-color: #FF9800; /* Material Orange 500 */
+      --primary-dark: #F57C00;   /* Material Orange 700 */
+      --background: #F5F5F5;     /* Material Light Background */
+      --surface: #FFFFFF;        /* Card surface */
+      --text-primary: #212121;
+      --text-secondary: #757575;
+      --border-color: #E0E0E0;
+      --shadow-depth-1: 0 2px 5px rgba(0,0,0,0.1), 0 2px 10px rgba(0,0,0,0.07);
+      --shadow-depth-2: 0 4px 10px rgba(0,0,0,0.15), 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--background);
+      color: var(--text-primary);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: rgba(0, 0, 0, 0.084);
+    }
+
+    .converter-card {
+      background: var(--surface);
+      border-radius: 4px; /* Classic Material 1 rounding */
+      padding: 24px;
+      width: 100%;
+      max-width: 400px;
+      border: 2px solid black;
+      border-radius: 20px;
+      box-shadow: var(--shadow-depth-1);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .converter-card:hover {
+      box-shadow: var(--shadow-depth-2);
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 24px;
+      color: var(--text-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Input Styling - Material Bottom Border Style */
+    .input-group {
+      position: relative;
+      margin-bottom: 24px;
+    }
+
+    .input-group input {
+      width: 100%;
+      border: none;
+      border-bottom: 2px solid var(--border-color);
+      padding: 8px 0;
+      font-size: 16px;
+      outline: none;
+      background: transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .input-group input:focus {
+      border-bottom-color: var(--primary-color);
+    }
+
+    .input-group label {
+      position: absolute;
+      top: -12px;
+      left: 0;
+      font-size: 12px;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+    }
+
+    .input-group input:focus + label {
+      color: var(--primary-color);
+    }
+
+    /* Select Layout */
+    .select-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .select-group {
+      flex: 1;
+      position: relative;
+    }
+
+    .select-group label {
+      display: block;
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .select-group select {
+      width: 100%;
+      border: none;
+      border-bottom: 2px solid var(--border-color);
+      background: transparent;
+      padding: 8px 0;
+      font-size: 16px;
+      outline: none;
+      cursor: pointer;
+      transition: border-color 0.2s ease;
+    }
+
+    .select-group select:focus {
+      border-bottom-color: var(--primary-color);
+    }
+
+    .arrow {
+      font-size: 18px;
+      color: var(--text-secondary);
+      margin-top: 16px;
+    }
+
+    /* Result area */
+    .result-display {
+      background: #FFF3E0; /* Light orange tint */
+      border-radius: 4px;
+      padding: 16px;
+      text-align: center;
+      margin-bottom: 24px;
+      border-left: 4px solid var(--primary-color);
+    }
+
+    .result-display p {
+      font-size: 14px;
+      border-radius: 20px;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .result-display .crc {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    /* Button Styling */
+    .btn {
+      width: 100%;
+      background-color: var(--primary-color);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 15px;
+      padding: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      outline: none;
+      box-shadow: 0 2px 2px rgba(0,0,0,0.15);
+      transition: background-color 0.2s, box-shadow 0.2s;
+    }
+
+    .btn:hover {
+      background-color: var(--primary-dark);
+      box-shadow: 0 4px 4px rgba(0,0,0,0.2);
+    }
+
+    .btn:active {
+      box-shadow: 0 1px 1px rgba(0,0,0,0.2);
+    }
